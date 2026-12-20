@@ -9,7 +9,7 @@ pip install -r requirements.txt
 
 # Get free Groq API key at https://groq.com
 # Create .env file:
-echo "GROQ_API_KEY=your_api_key_here" > .env
+echo "GROQ_API_KEY=your_groq_api_key_here" > .env" > .env
 
 # Run the app
 streamlit run app.py
